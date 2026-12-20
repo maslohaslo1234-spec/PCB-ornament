@@ -15,7 +15,7 @@ The circuit uses two classic integrated circuits:
 ## What I Added
 - **Christmas Tree Shape** – custom board outline on `Edge.Cuts` with an integrated top mounting hole for hanging on a tree or keychain.
 - **Thematic LED Placement** – positioned all 10 red LEDs across the branches like real festive lights.
-- **Easter Egg QR Code** – placed a scannable QR code on the trunk (`B.Silkscreen`) linking straight to my Day 2 game: [Flappy Santa on itch.io](https://maslohaslo.itch.io/flappy-santa).
+- **Easter Egg QR Code** – placed a scannable QR code on the trunk (`B.Silkscreen`) linking to my Day 2 game: [Flappy Santa on itch.io](https://maslohaslo.itch.io/flappy-santa).
 
 ## Bill of Materials (BOM) & Cost
 
