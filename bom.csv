@@ -1,0 +1,10 @@
+Comment,Designator,Footprint,LCSC Part #
+NE555P,U1,Package_DIP:DIP-8_W7.62mm,C46749
+CD4017BE,U2,Package_DIP:DIP-16_W7.62mm,C5640
+Red LED 5mm,D1 D2 D3 D4 D5 D6 D7 D8 D9 D10,LED_THT:LED_D5.0mm,C2286
+50k Potentiometer,RV1,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,C124358
+1k Resistor,R1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,C61502
+470R Resistor,R2,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,C17604
+0.01uF Capacitor,C1,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,C1410
+1uF Capacitor,C2,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,C915309
+Pin Header 1x02,J1,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C124375
