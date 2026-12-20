@@ -10,7 +10,7 @@ The circuit uses two classic integrated circuits:
 - **NE555P timer** running in astable mode to generate continuous clock pulses.
 - **CD4017 decade counter** that advances through 10 output pins (Q0–Q9) with every clock pulse, driving 10 LEDs in a continuous chase sequence.
 - **Potentiometer (RV1)** lets you manually tune the flashing speed.
-- The board is fully autonomous and powered by 5V DC via a 2-pin header.
+- The board is powered by 5V DC via a 2-pin header.
 
 ## What I Added
 - **Christmas Tree Shape** – custom board outline on `Edge.Cuts` with an integrated top mounting hole for hanging on a tree or keychain.
