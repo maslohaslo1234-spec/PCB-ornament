@@ -1,4 +1,4 @@
-# Flappy Santa Christmas Tree Ornament
+# Christmas Tree Ornament
 
 ![3D Render](images/pcb3d.png)
 
