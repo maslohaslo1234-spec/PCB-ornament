@@ -30,7 +30,7 @@ The circuit uses two classic integrated circuits:
 | C1 | 0.01µF (10nF) Capacitor | Ceramic Disc Capacitor | 1 | $0.03 | $0.03 |
 | C2 | 1µF Capacitor | Electrolytic Radial Capacitor | 1 | $0.05 | $0.05 |
 | J1 | 1x02 Pin Header | 2.54mm Pitch Power Socket | 1 | $0.08 | $0.08 |
-| - | Custom PCB | JLCPCB (5 pcs, blue soldermask) | 1 | ~$0.40 / board | $2.00 (min 5) |
+| - | Custom PCB | JLCPCB (5 pcs) | 1 | ~$0.40 / board | $2.00 (min 5) |
 
 **Total estimated component cost per unit:** ~$1.70  
 *(Manufacturing quote from JLCPCB: $2.00 for 5 PCBs + shipping)*
